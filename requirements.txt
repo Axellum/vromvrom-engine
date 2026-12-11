@@ -5,8 +5,8 @@
 # ─────────────────────────────────────────────────────────────────────────
 
 # ── Core / API ──
-fastapi>=0.165.0
-uvicorn>=0.55.0
+fastapi>=0.165.2
+uvicorn>=0.56.0
 starlette>=1.10.0
 pydantic>=2.14.4
 jinja2>=3.1.6
@@ -24,7 +24,7 @@ aiosqlite>=0.22.1          # accès SQLite async (DAG runner)
 # Plafonné à <2.0.0 : mcp 2.0.0 (28/07/2026) supprime mcp.server.fastmcp
 # et casse la CI de toutes les PR dependabot en aval. Migration vers l'API v2
 # à traiter séparément.
-mcp>=1.30.0,<2.0.0
+mcp>=2.3.0,<3.0.0
 
 # ── Mémoire vectorielle / RAG ──
 chromadb>=1.5.9
@@ -33,12 +33,12 @@ scikit-learn>=1.9.1        # ML Router (couche 2 du routage) — installé sur l
 onnxruntime>=1.32.0        # backend embeddings ChromaDB (all-MiniLM-L6-v2)
 
 # ── Utilitaires ──
-cachetools>=8.0.4
+cachetools>=8.0.5
 jsonschema>=4.26.0
 PyYAML>=6.0.4
 paho-mqtt>=2.2.0,<3.0      # failover_manager (MQTT)
-filelock>=4.3.2             # verrous sur fichiers partagés (config.json, BDD)
-cryptography>=50.0.2         # chiffrement au repos de google_token.json (Fernet, MCP_TOKEN_KEY)
+filelock>=4.3.3             # verrous sur fichiers partagés (config.json, BDD)
+cryptography>=51.0.1         # chiffrement au repos de google_token.json (Fernet, MCP_TOKEN_KEY)
 
 # ─────────────────────────────────────────────────────────────────────────
 # Dépendances OPTIONNELLES (le moteur dégrade gracieusement si absentes)

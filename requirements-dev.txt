@@ -10,5 +10,5 @@ pytest-cov>=7.1.0            # couverture (--cov configuré dans pyproject.toml)
 paramiko>=5.1.0             # requis par test_failover (failover_manager SSH)
 
 # ── Qualité / lint ──
-ruff>=0.17.6                # linter + isort (config dans pyproject.toml)
+ruff>=0.17.7                # linter + isort (config dans pyproject.toml)
 mypy>=2.4.1               # typage statique (config dans pyproject.toml)

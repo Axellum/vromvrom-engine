@@ -19,6 +19,10 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    ignore:
+      # mcp 2.x supprime mcp.server.fastmcp, que le moteur utilise : une seule mise à jour bloquait tout le groupe (#30, #36).
+      - dependency-name: "mcp"
+        versions: [">=2.0.0"]
     groups:
       python:
         patterns: ["*"]
